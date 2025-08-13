@@ -1,0 +1,5 @@
+.junie
+smarty/templates_c/*.php
+test.php
+test*.php
+.idea
